@@ -6,7 +6,7 @@ Based in Kagurazaka, Tokyo.
 
 ## About me
 
-Projects: Worked on OMS for major apparel brands, EC platforms for major food companies, and more.  
+Projects: Started with RPA development at a major shipping company, then moved on to EC platforms for major food companies and OMS for major apparel brands.  
 Hobbies: Into work cafés — that's about it. Lately just coding all the time.
 
 Still very much a work in progress as an engineer...
@@ -21,6 +21,8 @@ Still very much a work in progress as an engineer...
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white)
+
 
 ---
 
